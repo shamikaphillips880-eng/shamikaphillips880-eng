@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Shamicka Phillips 👋
 
-<!--
-**shamikaphillips880-eng/shamikaphillips880-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I'm an aspiring Software Engineer passionate about building practical software solutions and learning modern software engineering practices.
 
-Here are some ideas to get you started:
+## Currently Learning
+- Python
+- Git & GitHub
+- Software Engineering
+- Command Line Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Goals
+- Build production-quality CLI applications
+- Contribute to open source
+- Master testing and Git workflows
+- Prepare for Project Dynamo and other software engineering opportunities
+
+## Skills
+- Python
+- Git
+- GitHub
+- Linux/Terminal
+- Problem Solving
+
+## Current Project
+🚀 Building a professional software engineering portfolio through real-world projects.
+
+---
+*"Every expert was once a beginner who kept building."*
